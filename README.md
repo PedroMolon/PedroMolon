@@ -33,11 +33,6 @@ Minha principal área de foco é o ecossistema Java, mas estou sempre aberto a n
 ### Meus Projetos em Destaque
 
 Aqui estão alguns projetos que demonstram minhas habilidades na prática. Sinta-se à vontade para explorar e me dar feedback!
- 
-* **WalletPay API**
-    * **Descrição:** API RESTful para gerenciamento de carteira digital e transferências financeiras Peer-to-Peer (P2P), com foco em precisão monetária (`BigDecimal`), controle de concorrência otimista (`@Version`), atomicidade transacional (`@Transactional`), trilha de auditoria imutável e autenticação stateless com JWT (RSA).
-    * **Stack:** Java 21, Spring Boot, Spring Security (JWT RSA, RBAC), Spring Data JPA, PostgreSQL 16, Flyway, OpenAPI 3 / Swagger UI, JUnit 5, Mockito, Testcontainers, Docker.
-    * https://github.com/PedroMolon/walletpay-api
 
 * **FridgeAI**
     * **Descrição:** Aplicação inteligente que usa **IA (Google Gemini)** para gerenciar alimentos e sugerir receitas personalizadas baseadas no que você tem na geladeira, evitando o desperdício.
